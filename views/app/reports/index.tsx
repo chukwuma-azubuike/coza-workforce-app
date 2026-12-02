@@ -387,25 +387,6 @@ const Reports: React.FC = () => {
                         </GlobalReportProvider>
                     </If>
                 </ViewWrapper>
-                <If condition={!isGlobalPastor && !isCampusPastor}>
-                    <StaggerButtonComponent
-                        className="!bottom-32"
-                        buttons={[
-                            {
-                                iconName: 'warning',
-                                color: 'bg-rose-400',
-                                iconType: 'antdesign',
-                                handleClick: goToIncidentReport,
-                            },
-                            {
-                                iconName: 'graph',
-                                iconType: 'octicon',
-                                color: 'bg-green-400',
-                                handleClick: goToDepartmentReport,
-                            },
-                        ]}
-                    />
-                </If>
             </View>
         </ErrorBoundary>
     );
